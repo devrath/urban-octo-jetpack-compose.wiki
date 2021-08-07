@@ -1,5 +1,15 @@
 ![Banner](https://github.com/devrath/urban-octo-jetpack-compose/blob/main/assets/jetpackintro.png)
 
+### Trends in recent times on application development 
+* Recent trends in development involve building `declarative` and `reactive` approaches in building the UI 
+* Earlier approaches like `MVC`, `MVP` are being replaced by reactive style approaches like `MVVM`
+* In approaches like `MVVM` data is changed in `view-model`, the UI reacts to it.
+* This `declarative` and `reactive` approach is less error-prone and easier to test since we are working with values of data rather than the interactions.
+
+### `Declarative` and `Reactive` approaches in building the UI
+* Following the trends on developing the business logic this approach is now being followed in the development of the presentation layer also 
+* We understand `react` and `flutter` has gained popularity with this and `Jetpack-compose` is google's response to to this in native implementation.
+
 #### How the `Jetpack-Compose` fits in android architecture
 * `Jetpack Compose` is a new way of designing android applications using the kotlin language.
 * Earlier we used to have XML's to design the UI and the kotlin to write the business logic 
