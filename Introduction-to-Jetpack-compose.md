@@ -1,4 +1,12 @@
 ![Banner](https://github.com/devrath/urban-octo-jetpack-compose/blob/main/assets/jetpackintro.png)
+| **`Contents`** |
+| -------------- |
+| [`Trends` in recent times on application development ](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Introduction-to-Jetpack-compose#trends-in-recent-times-on-application-development) |
+| [`Declarative` and `Reactive` approaches in building the UI](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Introduction-to-Jetpack-compose#declarative-and-reactive-approaches-in-building-the-ui) |
+| [How the `Jetpack-Compose` fits in android architecture](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Introduction-to-Jetpack-compose#how-the-jetpack-compose-fits-in-android-architecture) |
+| [What `Jetpack Compose` provides](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Introduction-to-Jetpack-compose#what-jetpack-compose-provides) |
+| [Key features of `J-Compose`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Introduction-to-Jetpack-compose#key-features-of-j-compose) |
+
 
 #### `Trends` in recent times on application development 
 * Recent trends in development involve building `declarative` and `reactive` approaches in building the UI 
