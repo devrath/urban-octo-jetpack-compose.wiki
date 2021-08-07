@@ -32,4 +32,9 @@
   * In the declarative approach, You describe the UI on how it looks, and when you want to change the visibility of UI, You redraw the UI describing how the UI looks.
   * So you can observe that you are not grabbing the reference of the created view instead, you are calling the method that created the view just with different parameters.
   * In the `J-Compose` the entire view is not recreated but a part of it is redrawn.
-
+* *`It is Independent`* 
+  * Compose library is not coupled to the operating system which is an advantage for the developers.
+  * Say if google wants to update the constraint layout with something new, it has to release a new version of the operating system 
+  * Instead just the compose library is updated and some people may not update which is fine in turn it won't break the existing implementations.
+* *`It is Composable`*
+  * Because of this we don't need to build the view on activity and fragment level and instead as small chunks so it can be reused. 
