@@ -25,3 +25,11 @@
 * Implementing the material theming is easier using the `J-Compose`.
 * Building the lists and using animation is easier using `J-Compose`.
 
+#### Key features of `J-Compose`
+* *`It is Declarative`* 
+  * Traditional way of handling the view does not involve mutation and relies on imperative programming concepts.
+  * If you consider hiding the view, it involves `finding the view` using the `findViewById`and then setting the visibility using `setVisibility` param.
+  * In the declarative approach, You describe the UI on how it looks, and when you want to change the visibility of UI, You redraw the UI describing how the UI looks.
+  * So you can observe that you are not grabbing the reference of the created view instead, you are calling the method that created the view just with different parameters.
+  * In the `J-Compose` the entire view is not recreated but a part of it is redrawn.
+
