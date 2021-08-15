@@ -55,5 +55,10 @@
   * Further groovy got substituted as `kotlin + XML + kotlin-dsl`.
   * Final part to remove is to substitute `xml` with `kotlin`.
 * Jetpack compose proposes a `declarative approach`
-  * Till now we used to have an `imperative approach` -> Meaning, A XML is tied to the activity, The activity tells the XML on what to do and XML does it.
+  * Till now we used to have an `imperative approach` -> Meaning, A XML is tied to the activity, The activity tells the XML what to do and XML does it.
   * In compose, We don't have the imperative approach anymore. We have the activity and the compose functions
+  * Compose functions are contained within the `activity`
+  * Each `activity` has a `state` 
+  * Whenever the `state` changes, the part of the complete compose functions are rebuilt.
+  * This is a better way of representing the `xml`. We know we have an `input` and the `compose` function reacts to it providing the `output`
+  * compose function just knows how to build the UI based on the input, This is a declarative way of representing is very popular languages like `flutter` and `react`.
