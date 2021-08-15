@@ -6,7 +6,7 @@
 | [How the `Jetpack-Compose` fits in android architecture](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Introduction-to-Jetpack-compose#how-the-jetpack-compose-fits-in-android-architecture) |
 | [What `Jetpack Compose` provides](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Introduction-to-Jetpack-compose#what-jetpack-compose-provides) |
 | [Key features of `J-Compose`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Introduction-to-Jetpack-compose#key-features-of-j-compose) |
-| [Why should we use the Jetpack compose](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Introduction-to-Jetpack-compose#key-features-of-j-compose) |
+| [Why should we use the Jetpack compose](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Introduction-to-Jetpack-compose#why-should-we-use-the-jetpack-compose) |
 
 
 #### `Trends` in recent times on application development 
