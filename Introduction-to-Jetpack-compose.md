@@ -6,6 +6,7 @@
 | [How the `Jetpack-Compose` fits in android architecture](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Introduction-to-Jetpack-compose#how-the-jetpack-compose-fits-in-android-architecture) |
 | [What `Jetpack Compose` provides](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Introduction-to-Jetpack-compose#what-jetpack-compose-provides) |
 | [Key features of `J-Compose`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Introduction-to-Jetpack-compose#key-features-of-j-compose) |
+| [Why should we use the Jetpack compose](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Introduction-to-Jetpack-compose#key-features-of-j-compose) |
 
 
 #### `Trends` in recent times on application development 
@@ -46,3 +47,5 @@
   * Instead just the compose library is updated and some people may not update which is fine in turn it won't break the existing implementations.
 * *`It is Composable`*
   * Because of this we don't need to build the view on activity and fragment level and instead as small chunks so it can be reused. 
+
+#### `Why should we use the Jetpack compose`
