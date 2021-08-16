@@ -7,6 +7,7 @@
 | [What `Jetpack Compose` provides](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Introduction-to-Jetpack-compose#what-jetpack-compose-provides) |
 | [Key features of `J-Compose`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Introduction-to-Jetpack-compose#key-features-of-j-compose) |
 | [`Why` should we use the Jetpack compose](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Introduction-to-Jetpack-compose#why-should-we-use-the-jetpack-compose) |
+| [`Why` is it called `compose`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Introduction-to-Jetpack-compose#why-should-we-use-the-jetpack-compose) |
 
 
 #### `Trends` in recent times on application development 
@@ -62,3 +63,5 @@
   * Whenever the `state` changes, the part of the complete compose functions are rebuilt.
   * This is a better way of representing the `xml`. We know we have an `input` and the `compose` function reacts to it providing the `output`
   * compose function just knows how to build the UI based on the input, This is a declarative way of representing is very popular languages like `flutter` and `react`.
+
+#### `Why` is it called `compose`
