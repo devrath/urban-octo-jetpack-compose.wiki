@@ -7,7 +7,7 @@
 | [What `Jetpack Compose` provides](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Introduction-to-Jetpack-compose#what-jetpack-compose-provides) |
 | [Key features of `J-Compose`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Introduction-to-Jetpack-compose#key-features-of-j-compose) |
 | [`Why` should we use the Jetpack compose](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Introduction-to-Jetpack-compose#why-should-we-use-the-jetpack-compose) |
-| [`Why` is it called `compose`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Introduction-to-Jetpack-compose#why-should-we-use-the-jetpack-compose) |
+| [`Why` is it called `compose`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Introduction-to-Jetpack-compose#why-is-it-called-compose) |
 
 
 #### `Trends` in recent times on application development 
@@ -65,3 +65,5 @@
   * compose function just knows how to build the UI based on the input, This is a declarative way of representing is very popular languages like `flutter` and `react`.
 
 #### `Why` is it called `compose`
+* It's called compose because it's based on the composition pattern.
+* Old android UI mechanism is based on `inheritance`.
