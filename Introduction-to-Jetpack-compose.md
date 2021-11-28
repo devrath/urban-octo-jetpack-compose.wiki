@@ -28,7 +28,7 @@
 
 #### What `Jetpack Compose` provides 
 * It simplifies the UI development.
-* It increases the time involved in the process of building the UI so you can build applications faster. 
+* It decreases the time involved in the process of building the UI so you can build applications faster. 
 * It helps in minimizing the code we need to write in building the UI.
 * `J-Compose` is built to be interoperable with the existing UI.
 * It is developed with other jetpack library elements kept in mind.
