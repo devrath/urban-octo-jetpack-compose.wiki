@@ -1,8 +1,8 @@
 | `Contents` |
 | ---------- |
-| [`About composables`]() |
-| [`Naming conventions`]() |
-| [`Places to add the composables`]() |
+| [`About composables`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/What-are-composables#about-composables) |
+| [`Naming conventions`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/What-are-composables#naming-conventions) |
+| [`Places to add the composables`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/What-are-composables#places-to-add-the-composables) |
 | [`Button Composable`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Button-composable) | 
 
 
