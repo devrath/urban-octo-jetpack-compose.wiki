@@ -41,7 +41,7 @@ public fun ComponentActivity.setContent(
 * Finally add a compose function for the `setContent`
 
 ```kotlin
-class HelloWorldActivity : ComponentActivity(){
+class MainActivity : ComponentActivity(){
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
