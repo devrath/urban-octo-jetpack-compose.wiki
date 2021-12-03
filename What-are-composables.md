@@ -4,8 +4,8 @@
 | [`Naming conventions`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/What-are-composables#naming-conventions) |
 | [`Places to add the composables`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/What-are-composables#places-to-add-the-composables) |
 | [`Button Composable`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Button-composable) | 
-
-
+| [`Setting up of rows and columns`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Setting-up-of-rows-and-columns) |
+| [`Using the Modifiers on composables`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Using-the-Modifiers-on-composables) |
 
 
 ### `About composables`
