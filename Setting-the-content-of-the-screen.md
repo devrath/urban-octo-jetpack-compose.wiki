@@ -10,5 +10,31 @@ class MainActivity : ComponentActivity() {
 * `setContentView` is replaced by `setContent`.
 * The `setContent` returns a composable.
 * To define a UI in android, we write functions in kotlin, these functions are annotated with `@composable`
-* It is a common web development concept where we separate the UI into components that can be reused
-* `setContent` has all the components of the composable for the current screen 
+* It is a common web development concept where we separate the UI into components that can be reused.
+* `setContent` has all the components of the composable for the current screen. 
+
+```kotlin
+class MainActivity : ComponentActivity(){
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContent { 
+            
+        }
+    }
+}
+```
+
+* Now going more in detail for `setContent {}`
+* As seen below, `setContent` accepts a function.
+* Also it accepts not just any function, but a `composable` function. 
+* We have `setContent` that accepts composable and that composable can have another composable and so on 
+
+```kotlin
+public fun ComponentActivity.setContent(
+    parent: CompositionContext? = null,
+    content: @Composable () -> Unit
+) {
+   // Some code 
+}
+```
