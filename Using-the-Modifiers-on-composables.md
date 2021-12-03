@@ -10,4 +10,5 @@
 #### Other important points
 * Every `composable` has a `modifier` so that we can modify its properties.
 * Order of the modifiers matters, If we specify the same things in a different order, in turn, get a different result.
+* Modifiers are applied from outer toward inner layer.
 
