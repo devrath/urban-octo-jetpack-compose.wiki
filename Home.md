@@ -7,3 +7,4 @@ Welcome to the urban-octo-jetpack-compose wiki!
 | [`Button Composable`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Button-composable) | 
 | [`Setting up of rows and columns`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Setting-up-of-rows-and-columns) |
 | [`Using the Modifiers on composables`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Using-the-Modifiers-on-composables) |
+| [`Elements of Composable`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Elements-of-Composable) |
