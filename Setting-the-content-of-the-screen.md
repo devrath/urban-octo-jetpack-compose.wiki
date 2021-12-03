@@ -38,3 +38,22 @@ public fun ComponentActivity.setContent(
    // Some code 
 }
 ```
+* Finally add a compose function for the `setContent`
+
+```kotlin
+class HelloWorldActivity : ComponentActivity(){
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContent {
+            GreetingScreen("Hello World")
+        }
+    }
+
+    @Composable
+    private fun GreetingScreen(displayText: String) {
+        Text(text = displayText)
+    }
+}
+```
+* If you don't `annotate` the function with `@compose`, You would end up with an error `Functions which invoke @Composable functions must be marked with the @Composable annotation`
