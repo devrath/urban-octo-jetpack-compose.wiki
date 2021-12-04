@@ -11,3 +11,15 @@
 
 
 ### `Surface Composable`
+```kotlin
+Surface(modifier = Modifier
+                   .fillMaxSize()
+                   .background(color = Color.Gray)
+) {
+  // ----> Code for all the view
+}
+```
+* Adding a surface to a composable is very useful, This helps in determining the size of the current screen so we can add other composables.
+* It is one of the simple composable that the jetpack composable provides.
+* So the surface we can consider as a root view of the screen.
+
