@@ -23,3 +23,21 @@ Surface(modifier = Modifier
 * It is one of the simple composable that the jetpack composable provides.
 * So the surface we can consider as a root view of the screen.
 
+### `Wrapping the content of composable`
+* Wrapping the composable helps in providing the ability for a composable to occupy the space it requires.
+* It is one of the modifier types
+```kotlin
+Text(
+     text = context.resources.getString(R.string.hello_world),
+     modifier = Modifier
+                .wrapContentSize()
+                .background(color = Color.Blue)
+                .padding(20.dp),
+                style = TextStyle(
+                          color = Color.White,
+                          fontSize = 21.sp
+                        )
+     )
+```
+
+### `Aligning the Composables`
