@@ -70,3 +70,6 @@ Text(
 * *`Row`* -> Here views are placed one after another in horizontal direction.
 * *`Column`* -> Here views are places one after another in vertical direction.
 * *`Box`* -> Here the views are placed one above another 
+
+### `Extract composable for reuse`
+* We can extract the composable into a single function and reuse them as needed just as regular functions, and differentiate between them via the input parameters.
