@@ -65,5 +65,8 @@ Text(
 * Its a param belonging to `ContentSize`
 
 ### `Multiple composable inside a single parent`
-
 * Solution to this `Row`, `Column`, `Box` composable
+![Banner](https://github.com/devrath/urban-octo-jetpack-compose/blob/main/assets/row_column_box.png)
+* *`Row`* -> Here views are placed one after another in horizontal direction.
+* *`Column`* -> Here views are places one after another in vertical direction.
+* *`Box`* -> Here the views are placed one above another 
