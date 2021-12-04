@@ -3,6 +3,7 @@
 | [`Surface Composable`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Elements-of-Composable#surface-composable) |
 | [`Wrapping the content of composable`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Elements-of-Composable#wrapping-the-content-of-composable) |
 | [`Aligning the Composables`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Elements-of-Composable#aligning-the-composables) |
+| [`Multiple composable inside a single parent`]() |
 | [`Row, Column, Box composables`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Elements-of-Composable#row-column-box-composables) |
 | [`Layouts with rows and columns`]() |
 | [`Extract composables for reuse`]() |
@@ -63,5 +64,8 @@ Text(
 ```
 * We use the `alignment` param to align the composable in a particular position with respect to its parent.
 * Its a param belonging to `ContentSize`
+
+### `Multiple composable inside a single parent`
+
 
 ### `Row, Column, Box composables`
