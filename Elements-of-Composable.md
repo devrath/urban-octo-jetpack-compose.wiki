@@ -6,7 +6,7 @@
 | [`Multiple composable inside a single parent`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Elements-of-Composable#multiple-composable-inside-a-single-parent) |
 | [`Layouts with rows and columns`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Elements-of-Composable#multiple-composable-inside-a-single-parent) |
 | [`Extract composables for reuse`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Elements-of-Composable#extract-composable-for-reuse) |
-| [`Arragments for rows and columns`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Elements-of-Composable#arragments-for-rows-and-columns) |
+| [`Arragments for rows and columns`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Elements-of-Composable#arrangements-for-rows-and-columns) |
 | [`Combine and nest rows and columns`]() |
 
 
