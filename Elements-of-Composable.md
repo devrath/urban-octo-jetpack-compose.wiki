@@ -41,3 +41,25 @@ Text(
 ```
 
 ### `Aligning the Composables`
+```kotlin
+ Surface(modifier = Modifier
+            .fillMaxSize()
+            .background(color = Color.Gray),
+        ) {
+            Text(
+                text = context.resources.getString(R.string.hello_world),
+                modifier = Modifier
+                    .wrapContentSize(
+                        align = Alignment.BottomCenter
+                    )
+                    .background(color = Color.Blue)
+                    .padding(20.dp),
+                style = TextStyle(
+                    color = Color.White,
+                    fontSize = 21.sp
+                )
+            )
+        }
+```
+* We use the `alignment` param to align the composable in a particular position with respect to its parent.
+* Its a param belonging to `ContentSize`
