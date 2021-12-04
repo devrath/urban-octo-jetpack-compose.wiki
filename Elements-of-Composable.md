@@ -73,3 +73,5 @@ Text(
 
 ### `Extract composable for reuse`
 * We can extract the composable into a single function and reuse them as needed just as regular functions, and differentiate between them via the input parameters.
+
+### `Arragments for rows and columns`
