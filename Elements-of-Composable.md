@@ -1,7 +1,7 @@
 | `Contents` |
 | ---------- |
 | [`Surface Composable`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Elements-of-Composable#surface-composable) |
-| [`Wrapping the content of composable`]() |
+| [`Wrapping the content of composable`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Elements-of-Composable#wrapping-the-content-of-composable) |
 | [`Aligning the Composables`]() |
 | [`Row, Column, Box composables`]() |
 | [`Layouts with rows and columns`]() |
