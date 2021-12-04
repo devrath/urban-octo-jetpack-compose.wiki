@@ -72,6 +72,9 @@ Text(
 * *`Box`* -> Here the views are placed one above another 
 
 ### `Extract composable for reuse`
-* We can extract the composable into a single function and reuse them as needed just as regular functions, and differentiate between them via the input parameters.
+* We can extract the composable into a single function and reuse them as needed just as regular functions and differentiate between them via the input parameters.
 
-### `Arragments for rows and columns`
+### `Arrangements for rows and columns`
+* We can use `arrangement` and `alignment` for placing the views on the surface to get different output
+* Row ---->`Horizontal arrangement` and `Vertical alignment`
+* Column ---->`Vertical arrangement` and `Horizontal alignment`
