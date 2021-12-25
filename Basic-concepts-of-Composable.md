@@ -12,3 +12,8 @@
 * Meaning to say that the output of composable is dynamic depending on the type of the input.
  
 ### `Recomposition`
+* In `imperative approach`, We had methods in the `activity` that used to notify the UI that the change had to be done
+* In `declarative approach` we have `Recomposition` helps in rebuilding the entire UI and the state to be changed.
+  * Drawing the entire UI is not a feasible approach, So the compose internally has some mechanism to decide, which elements to draw and which elements not to draw.
+  * Basically recomposition means changing the state of the UI.
+
