@@ -6,8 +6,12 @@
 * `Recomposition` is basically the process of redrawing the screen and basically reloading the composable.
 * To trigger a recomposition, basically we need to have a state for the composable.
 * A `state` in an application is any value that can change over time.
-
-
+* In `JetpackCompose`, We need to implement state as a standalone component for a composable.
+* There is the unidirectional flow: _**`Event`**_ -----> _**`Update State`**_ -----> _**`Display State`**_
+* _**Advantages of State**_
+  * Since there is unidirectional flow from `state` ---> `UI` and `UI` ---> `state`, Individual components are easily testable.
+  * Since the state is updated in one place, there is less possibility of the cause of bugs. 
+  * All the states are immediately reflected in UI by the observable state holders.
 
 #### `Adding state to list`
 
