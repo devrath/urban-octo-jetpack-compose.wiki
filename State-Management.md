@@ -5,7 +5,7 @@
 | `Contents` |
 | ---------- |
 | [`State and recomposition`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/State-Management#state-and-recomposition) |
-| [`Recomposition in detail`]() |
+| [`Recomposition in detail`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/State-Management#recomposition-in-detail) |
 
 
 #### `State and recomposition`
