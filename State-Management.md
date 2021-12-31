@@ -25,8 +25,16 @@
   * Since the state is updated in one place, there is less possibility of the cause of bugs. 
   * All the states are immediately reflected in UI by the observable state holders.
 
-#### `Recomposition in detail`
+***
 
+#### **`Recomposition in detail`**
+* Some important terminologies here are 
+  * `Composition` 
+     * 
+  * `ReComposition`
+  * `Remember`
+
+***
 
 #### `Adding state to list`
 
