@@ -3,6 +3,12 @@
 * Based on the state the UI is being built.
 
 #### `State and recomposition`
+
+<p align="center">
+  <img width=600 height=350 src="https://github.com/devrath/urban-octo-jetpack-compose/blob/main/assets/events.png">
+</p>
+
+
 * `Recomposition` is basically the process of redrawing the screen and basically reloading the composable.
 * To trigger a recomposition, basically we need to have a state for the composable.
 * A `state` in an application is any value that can change over time.
