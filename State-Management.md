@@ -2,6 +2,12 @@
 * Concept of the state is the important part of the `compose concept`.
 * Based on the state the UI is being built.
 
+| `Contents` |
+| ---------- |
+| [`State and recomposition`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/State-Management#state-and-recomposition) |
+| [`Recomposition in detail`]() |
+
+
 #### `State and recomposition`
 
 <p align="center">
@@ -18,6 +24,9 @@
   * Since there is unidirectional flow from `state` ---> `UI` and `UI` ---> `state`, Individual components are easily testable.
   * Since the state is updated in one place, there is less possibility of the cause of bugs. 
   * All the states are immediately reflected in UI by the observable state holders.
+
+#### `Recomposition in detail`
+
 
 #### `Adding state to list`
 
