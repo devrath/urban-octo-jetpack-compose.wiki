@@ -30,7 +30,8 @@
 #### **`Recomposition in detail`**
 * Some important terminologies here are 
   * `Composition` 
-     * 
+     * Compose means drawing something, Say a function annotated with `compose` draws a UI. 
+     * Now 
   * `ReComposition`
   * `Remember`
 
