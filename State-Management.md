@@ -43,6 +43,8 @@
        val (value, setValue) = mutableStateOf(default)  // -- > WAY-2
        var value by mutableStateOf(default)             // -- > WAY-3
        ```
+     * The `state variable` is like a remote control used to control the drawing of a view, also can say re-drawing of a view. We don't need to call the function again but we just set the state variables.
+ 
 
   * `Remember`
 
