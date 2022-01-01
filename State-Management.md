@@ -51,6 +51,9 @@
      * `State variable` lies outside the composable function but if we use `remember` we can use the `state variable inside the composable function also.
      * Without the `remember function` if we use the state function, When the UI is re-drawn the variable is `re-set`. But by using the `remember block` we can ask to make the state retrieve the previous state.  
      * Encapsulating the state variable within a composable function is done using something called `remember`
+     * Using the remember we can ask them to remember function to retrieve the previous state when recomposed instead of creating a new state.
+and hence making it persist within the recomposable function.
+     * Best way is to supply the `state variable` externally and instead of adding to the `compose` function so that there is the separation of `business logic` and `UI logic` and the state restoration is handled in a better way.
 
 ***
 
