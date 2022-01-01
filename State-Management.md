@@ -31,8 +31,12 @@
 * Some important terminologies here are 
   * `Composition` 
      * Compose means drawing something, Say a function annotated with `compose` draws a UI. 
-     * Now 
+     * Now a compose function is nested with multiple nested compose functions, Now it follows a similar tree structure drawing principle
   * `ReComposition`
+     * Now coming to recomposition, we need to understand how it works. 
+     * Would it redraw all the UI every time, If we are re-drawing every time, it will be an expensive operation sure.
+     * UI update is handled by recomposition, but we need a way to tell for recomposition.
+     * We control the composition by using the state variable. The `state variable` is a wrapper around a normal variable.
   * `Remember`
 
 ***
