@@ -37,6 +37,13 @@
      * Would it redraw all the UI every time, If we are re-drawing every time, it will be an expensive operation sure.
      * UI update is handled by recomposition, but we need a way to tell for recomposition.
      * We control the composition by using the state variable. The `state variable` is a wrapper around a normal variable.
+     * We usually define the `state variable` in three ways
+       ```kotlin
+       val mutableState = mutableStateOf(default)       // -- > WAY-1
+       val (value, setValue) = mutableStateOf(default)  // -- > WAY-2
+       var value by mutableStateOf(default)             // -- > WAY-3
+       ```
+
   * `Remember`
 
 ***
