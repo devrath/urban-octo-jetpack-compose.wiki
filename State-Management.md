@@ -48,6 +48,8 @@
      * Say when there are 5 layers of composable defined as a tree hierarchy. Each layer has a state and if you update just of the states, all other states are not affected and just that particular state layer is `recomposed`.
 
   * `Remember`
+     * `State variable` lies outside the composable function but if we use `remember` we can use the `state variable inside the composable function also.
+     * Without the `remember function` if we use the state function, When the UI is re-drawn the variable is `re-set`. But by using the `remember block` we can ask make the state retrieve the previous state.  
 
 ***
 
