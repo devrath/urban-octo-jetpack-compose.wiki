@@ -7,4 +7,4 @@ Welcome to the urban-octo-jetpack-compose wiki!
 | [`Using the Modifiers on composables`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Using-the-Modifiers-on-composables) |
 | [`Elements of Composable`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Elements-of-Composable) |
 | [`Basic concepts of Composable`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Basic-concepts-of-Composable) |
-| [`Recomposition explained in detail`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Recomposition-explained-in-detail) |
+| [`State Management`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/State-Management) |
