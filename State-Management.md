@@ -44,7 +44,8 @@
        var value by mutableStateOf(default)             // -- > WAY-3
        ```
      * The `state variable` is like a remote control used to control the drawing of a view, also can say re-drawing of a view. We don't need to call the function again but we just set the state variables.
- 
+     * Business logic needs to worry about only updating the state variables and the UI will take care of redrawing from its own. We don't access the object by its ID and stuff like that.
+     * Say when there are 5 layers of composable defined as a tree hierarchy. Each layer has a state and if you update just of the states, all other states are not affected and just that particular state layer is `recomposed`.
 
   * `Remember`
 
