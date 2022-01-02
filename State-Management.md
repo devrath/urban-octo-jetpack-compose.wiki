@@ -7,7 +7,7 @@
 | [`State and recomposition`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/State-Management#state-and-recomposition) |
 | [`Recomposition in detail`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/State-Management#recomposition-in-detail) |
 | [`State hoisting`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/State-Management#state-hoisting) |
-| [`Using the state in the view-model`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/State-Management#state-hoisting) |
+| [`Using the state in the view-model`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/State-Management#using-the-state-in-the-view-model) |
 
 
 #### `State and recomposition`
