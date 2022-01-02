@@ -59,9 +59,10 @@ and hence making it persist within the recomposable function.
 ***
 
 #### `State hoisting`
-* We understood that we can have the state of the composable in globally, Then we moved the state into the leaf compoable and showed to handle it.
-* But this results giving multiple composables to manage the state, which is a bad practice.
-* We need to have single source of truth, Meaning the parent most root composable can have the state of all the composable in its children hierarchy.
+* We understood that we can have the state of the composable globally, Then we moved the state into the leaf composable and showed to handle it.
+* But this results in giving multiple composable to manage the state, which is a bad practice.
+* We need to have a single source of truth, Meaning the parent most root composable can have the state of all the composable in its children hierarchy.
+* Also we need to keep in main the state and updating to the states must be done from a single point of reference
 
 #### `Adding states to a text field`
 
