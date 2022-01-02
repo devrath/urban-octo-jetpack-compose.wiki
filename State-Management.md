@@ -65,3 +65,5 @@ and hence making it persist within the recomposable function.
 * Also we need to keep in main the state and updating to the states must be done from a single point of reference
 
 #### `Lifting state to the view model`
+* `View model` is a class responsible for preparing and managing the state of UI for `fragments` and `activities`.
+ 
