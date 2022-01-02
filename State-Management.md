@@ -67,4 +67,13 @@ and hence making it persist within the recomposable function.
 
 #### `Using the state in the view-model`
 * `View model` is a class responsible for preparing and managing the state of UI for `fragments` and `activities`.
+* `View model` has the relationship with the `view` in order to prepare the data to be displayed in the presentation layer.
+* The `view` binds to the `view model` and expects something to be displayed. Something can be the input data.
+* The `view model` also contains the `UI-state`, This state is responsible for preparing and managing the UI. The `UI-state` is basically what the UI will display.
+* Now we can have the logic for displaying and managing the widgets in `view model` instead of the `view`.
+* `UI-state` will acts as a single source of truth for the view.
+* Now the `UI-state` is present in the view model, Instead of `view` asking for the `new states` every time for the `view model`, There is a better approach of binding the view object to a `live data` state so that when the `live data` is updated the bound UI is also updated.
+* Also the `live data` is `life cycle aware`. Basically using the `live data` one can bind the `view` to the view model and expect to be updated when the `live data` changes.
+
+
  
