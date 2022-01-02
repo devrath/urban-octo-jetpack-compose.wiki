@@ -6,6 +6,7 @@
 | ---------- |
 | [`State and recomposition`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/State-Management#state-and-recomposition) |
 | [`Recomposition in detail`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/State-Management#recomposition-in-detail) |
+| [`State hoisting`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/State-Management#recomposition-in-detail) |
 
 
 #### `State and recomposition`
@@ -56,8 +57,6 @@ and hence making it persist within the recomposable function.
      * Best way is to supply the `state variable` externally and instead of adding to the `compose` function so that there is the separation of `business logic` and `UI logic` and the state restoration is handled in a better way.
 
 ***
-
-#### `Adding state to list`
 
 #### `State hoisting`
 
