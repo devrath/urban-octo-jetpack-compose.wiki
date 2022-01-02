@@ -64,6 +64,4 @@ and hence making it persist within the recomposable function.
 * We need to have a single source of truth, Meaning the parent most root composable can have the state of all the composable in its children hierarchy.
 * Also we need to keep in main the state and updating to the states must be done from a single point of reference
 
-#### `Adding states to a text field`
-
 #### `Lifting state to the view model`
