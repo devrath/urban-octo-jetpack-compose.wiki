@@ -7,6 +7,7 @@
 | [`State and recomposition`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/State-Management#state-and-recomposition) |
 | [`Recomposition in detail`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/State-Management#recomposition-in-detail) |
 | [`State hoisting`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/State-Management#state-hoisting) |
+| [`Using the state in the view-model`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/State-Management#state-hoisting) |
 
 
 #### `State and recomposition`
@@ -64,6 +65,6 @@ and hence making it persist within the recomposable function.
 * We need to have a single source of truth, Meaning the parent most root composable can have the state of all the composable in its children hierarchy.
 * Also we need to keep in main the state and updating to the states must be done from a single point of reference
 
-#### `Lifting state to the view model`
+#### `Using the state in the view-model`
 * `View model` is a class responsible for preparing and managing the state of UI for `fragments` and `activities`.
  
