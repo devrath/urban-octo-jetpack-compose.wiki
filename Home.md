@@ -8,3 +8,4 @@ Welcome to the urban-octo-jetpack-compose wiki!
 | [`Elements of Composable`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Elements-of-Composable) |
 | [`Basic concepts of Composable`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Basic-concepts-of-Composable) |
 | [`State Management`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/State-Management) |
+| [`Widgets used in composables`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Widgets-Used-in-composables) |
