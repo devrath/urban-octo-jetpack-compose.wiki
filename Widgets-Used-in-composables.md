@@ -7,5 +7,30 @@
 * `Rows` and `columns` are important because, Unless there are `rows` and `columns`, If we add to views to a container, The views will overlap
 * Depending on whether you want to align the views horizontally next to each other or vertically below one another we can use rows and columns respectively.
 
-
+```kotlin
+// Adding rows
+@Composable
+private fun CurrentScreen() {
+    CodeTheme {
+        Surface(color = MaterialTheme.colors.background) {
+           Row() {
+               Text(text = "Text1")
+               Text(text = "Text2")
+           }
+        }
+    }
+}
+// Adding column
+@Composable
+private fun CurrentScreen() {
+    CodeTheme {
+        Surface(color = MaterialTheme.colors.background) {
+           Column() {
+               Text(text = "Text1")
+               Text(text = "Text2")
+           }
+        }
+    }
+}
+```
 
