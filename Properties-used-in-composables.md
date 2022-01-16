@@ -24,6 +24,14 @@
 | `Modifier.width(300.dp)` | `Setting the width of the composable to 300dp` |
 | `Modifier.width(300.dp).fillMaxWidth(1F)` | `Setting the width of the composable to 300dp and later within that 300dp fill to maz width` |
 | `Modifier.width(300.dp)` | `Setting the width of the composable to 300dp` |
+| `Modifier.requiredWidth(900.dp)` | `Here we can force the container to streach up to certain width specified even though the screen size is less of than it` |
+| `Modifier.padding(800.dp)` | `It usually takes the container where it is specified and pushes the contents of the container into its center. Also we can set the padding to one, two, three or all four sides` |
+| `Modifier.offset(20.dp,30.dp)` | `Offset basically gives a position of a and y axis from the starting top most point of composable` |
+| `Margin` | `Composable does not have the margin, and we attain it with adding padding to one more container` |
+
+
+
+
 
 
 
