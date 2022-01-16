@@ -30,6 +30,7 @@
 | `Modifier.offset(20.dp,30.dp)` | `Offset basically gives a position of a and y axis from the starting top most point of composable` |
 | `Margin` | `Composable does not have the margin, and we attain it with adding padding to one more container` |
 | `Modifier.border(5.dp, Color.Blue, shape = RectangleShape)` | `A nice handy extension for modifier is making border of the composable, This can be a substitute for a drawable which we earlier had in android` |
+| `Modifier.clickable {}` | `Using this property of composable, we can make any composable into a clickable` |
 
 
 ### Modifiers, They can be applied multiple times
