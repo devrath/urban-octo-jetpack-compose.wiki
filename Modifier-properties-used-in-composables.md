@@ -1,6 +1,7 @@
 | **`Contents`** |
 | -------------- |
 | [Modifiers](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Properties-used-in-composables#modifiers) |
+| [Modifiers, They can be applied multiple times](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Properties-used-in-composables#modifiers) |
 
 
 ### Modifiers
@@ -28,7 +29,10 @@
 | `Modifier.padding(800.dp)` | `It usually takes the container where it is specified and pushes the contents of the container into its center. Also we can set the padding to one, two, three or all four sides` |
 | `Modifier.offset(20.dp,30.dp)` | `Offset basically gives a position of a and y axis from the starting top most point of composable` |
 | `Margin` | `Composable does not have the margin, and we attain it with adding padding to one more container` |
+| `Modifier.border(5.dp, Color.Blue, shape = RectangleShape)` | `A nice handy extension for modifier is making border of the composable, This can be a substitute for a drawable which we earlier had in android` |
 
+
+### Modifiers, They can be applied multiple times
 
 
 
