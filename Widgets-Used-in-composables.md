@@ -1,6 +1,7 @@
 | `Contents` |
 | ---------- |
 | [`Row & Columns`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Widgets-Used-in-composables#row--columns) |
+| [`Spacer`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Widgets-Used-in-composables#row--columns) |
 
 
 ### Row & Columns
@@ -40,3 +41,5 @@ private fun CurrentScreen() {
 <p align="center">
   <img src="https://github.com/devrath/urban-octo-jetpack-compose/blob/main/assets/columnAndRow.png">
 </p>
+
+### Spacer
