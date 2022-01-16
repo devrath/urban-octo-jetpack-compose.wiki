@@ -3,6 +3,7 @@
 | [`Row & Columns`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Widgets-Used-in-composables#row--columns) |
 | [`Spacer`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Widgets-Used-in-composables#spacer) |
 | [`Box`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Widgets-Used-in-composables#spacer) |
+| [`Surface`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Widgets-Used-in-composables#spacer) |
 
 
 
@@ -63,3 +64,30 @@ Column(Modifier.background(Color.Gray).fillMaxSize()
 -----------------------
 
 ### Box
+* A `box composable` is similar to a `frame layout` that we had.
+* Inside the `box composable` we can add other composables and each composable will be stacked one above another.
+* We can add it like a container to place the children's in it as we need.
+* Many alignment properties are there.
+  * TopStart
+  * TopCenter
+  * TopEnd
+  * CenterStart
+  * Center
+  * CenterEnd
+  * BottomStart
+  * BottomCenter
+  * BottomEnd
+  * Top
+  * CenterVertically
+  * Bottom
+  * Start
+  * CenterHorizontally
+  * End
+
+-----------------------
+
+### Surface
+
+
+
+
