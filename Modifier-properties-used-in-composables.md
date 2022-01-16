@@ -1,7 +1,7 @@
 | **`Contents`** |
 | -------------- |
 | [Modifiers](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Properties-used-in-composables#modifiers) |
-| [Modifiers, They can be applied multiple times](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Properties-used-in-composables#modifiers) |
+| [Modifiers, They can be applied multiple times](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Modifier-properties-used-in-composables#modifiers-they-can-be-applied-multiple-times) |
 
 
 ### Modifiers
@@ -33,7 +33,17 @@
 
 
 ### Modifiers, They can be applied multiple times
-
+* Unlike the regular properties that we had in XML, where we could apply only one on view. we can apply multiple times and modify the new required composable.
+```kotlin
+Modifier.background(Color.Gray)
+        .width(300.dp)
+        .fillMaxHeight(0.5F)
+        .border(5.dp, Color.Blue, shape = RectangleShape)
+        .padding(50.dp)
+        .border(5.dp, Color.Red, shape = RectangleShape)
+        .padding(50.dp)
+        .border(5.dp, Color.Cyan, shape = RectangleShape)
+```
 
 
 
