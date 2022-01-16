@@ -2,6 +2,8 @@
 | ---------- |
 | [`Row & Columns`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Widgets-Used-in-composables#row--columns) |
 | [`Spacer`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Widgets-Used-in-composables#spacer) |
+| [`Box`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Widgets-Used-in-composables#spacer) |
+
 
 
 ### Row & Columns
@@ -58,3 +60,6 @@ Column(Modifier.background(Color.Gray).fillMaxSize()
                 )
             }
 ```
+-----------------------
+
+### Box
