@@ -45,3 +45,16 @@ private fun CurrentScreen() {
 -----------------------
 
 ### Spacer
+* Spacer is like an empty view used to add a empty composable in a view hierarchy.
+```kotlin
+Column(Modifier.background(Color.Gray).fillMaxSize()
+            ) {
+                Text(
+                    modifier = Modifier.background(Color.Magenta), text = "Text1", style = TextStyle(color = Color.White)
+                )
+                Spacer(modifier = Modifier.height(10.dp))
+                Text(
+                    modifier = Modifier.background(Color.Blue), text = "Text2", style = TextStyle(color = Color.White)
+                )
+            }
+```
