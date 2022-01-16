@@ -33,4 +33,10 @@ private fun CurrentScreen() {
     }
 }
 ```
+* Say we use a column then the combination is `verticalArrangement` and `horizontalAlignment` or either one of them in combination.
+* Say we use a row then the combination would be `horizantalArrangement` and `verticalAlignment`or either one of them in combination.
+* Just to remember this we can keep `arrangement` for the first preference and `alignment` as last. 
 
+<p align="center">
+  <img width=600 height=350 src="https://github.com/devrath/urban-octo-jetpack-compose/blob/main/assets/columnAndRow.png">
+</p>
