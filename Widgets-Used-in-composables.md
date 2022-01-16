@@ -38,5 +38,5 @@ private fun CurrentScreen() {
 * Just to remember this we can keep `arrangement` for the first preference and `alignment` as last. 
 
 <p align="center">
-  <img width=600 height=350 src="https://github.com/devrath/urban-octo-jetpack-compose/blob/main/assets/columnAndRow.png">
+  <img src="https://github.com/devrath/urban-octo-jetpack-compose/blob/main/assets/columnAndRow.png">
 </p>
