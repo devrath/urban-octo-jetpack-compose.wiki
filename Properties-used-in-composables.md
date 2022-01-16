@@ -16,3 +16,15 @@
   * We can add information using modifiers like accessibility labels.
 * Modifiers properties can be applied to any composable in the library, Like `text`,`column`,`row`,`images`,`etc..`
 
+| `Modifier Parameters` | `Description` |
+| --------------------- | --------------------- |
+| `Modifier.background(Color.Green)` | `Setting the background of the composable` |
+| `Modifier.fillMaxHeight(0.5F)` | `Setting the height of the container to 50% of its parent` |
+| `Modifier.fillMaxWidth(1F)` | `Setting the width of the container to 100% of its parent` |
+| `Modifier.width(300.dp)` | `Setting the width of the composable to 300dp` |
+| `Modifier.width(300.dp).fillMaxWidth(1F)` | `Setting the width of the composable to 300dp and later within that 300dp fill to maz width` |
+| `Modifier.width(300.dp)` | `Setting the width of the composable to 300dp` |
+
+
+
+
