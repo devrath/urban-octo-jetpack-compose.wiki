@@ -88,6 +88,7 @@ Column(Modifier.background(Color.Gray).fillMaxSize()
 
 ### Surface
 * Surface composable makes the code easier and explicitly indicates that the code uses material surface.
+* It is kind of similar to `card view`
 ```kotlin
  Surface(
             color = MaterialTheme.colors.onPrimary,
