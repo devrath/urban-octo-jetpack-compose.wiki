@@ -3,7 +3,7 @@
 | [`Row & Columns`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Widgets-Used-in-composables#row--columns) |
 | [`Spacer`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Widgets-Used-in-composables#spacer) |
 | [`Box`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Widgets-Used-in-composables#spacer) |
-| [`Surface`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Widgets-Used-in-composables#spacer) |
+| [`Surface`](https://github.com/devrath/urban-octo-jetpack-compose/wiki/Widgets-Used-in-composables#surface) |
 
 
 
@@ -87,7 +87,19 @@ Column(Modifier.background(Color.Gray).fillMaxSize()
 -----------------------
 
 ### Surface
-
-
+* Surface composable makes the code easier and explicitly indicates that the code uses material surface.
+```kotlin
+ Surface(
+            color = MaterialTheme.colors.onPrimary,
+            border = BorderStroke(1.dp, MaterialTheme.colors.secondary),
+            shape = RoundedCornerShape(8.dp),
+            elevation = 8.dp
+        ) {
+            Text(
+                text = "example",
+                modifier = Modifier.padding(8.dp)
+            )
+        }
+```
 
 
